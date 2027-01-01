@@ -1,12 +1,16 @@
 # Stanorius Software
 
-Landing page & portfolio for **[ghostrager1990.github.io](https://ghostrager1990.github.io/)** — showcasing open-source C#/.NET Windows performance, display, memory, and networking utilities.
+Landing page & showcase for **[ghostrager1990.github.io](https://ghostrager1990.github.io/)** — lightweight open-source Windows utilities and privacy-first browser apps.
 
-## Featured Open-Source Utilities
+## Open-Source Windows Utilities
 - **[ShaderPurge](https://github.com/ghostrager1990/ShaderPurge)** (`v1.2.0`) — Universal GPU driver, Direct3D, Vulkan & game launcher shader cache optimizer.
 - **[NetPulseShaper](https://github.com/ghostrager1990/NetPulseShaper)** (`v2.0.0`) — Passive WinDivert network monitor, native Firewall COM control & Route Radar.
 - **[PhotonTray](https://github.com/ghostrager1990/PhotonTray)** (`v1.3.0`) — Windows 11 DDC/CI brightness & contrast tray flyout with automatic HDR SDR-brightness control.
 - **[RAM Cleaner & Standby Purger](https://github.com/ghostrager1990/RAM-Cleaner-Standby-Purger)** (`v1.1.0`) — Native NT kernel standby list & working set purger with game-pause exclusions.
+
+## Live Web Apps (100% Client-Side, Zero Uploads)
+- **[ClipZap](https://www.clipzap.site/)** — Private in-browser video trimmer, GIF maker, crop/letterbox tool, snapshot grabber & WAV audio extractor.
+- **[Sarkar Resizer](https://sarkar-resizer.vercel.app/)** — Indian govt exam photo & signature optimizer (SSC, UPSC, IBPS, NTA NEET/JEE, Passport) with DOP stamp & 20–50 KB compression.
 
 ---
 © 2027 Stanorius Software · [@ghostrager1990](https://github.com/ghostrager1990)
