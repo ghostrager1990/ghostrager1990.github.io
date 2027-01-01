@@ -12,5 +12,8 @@ Landing page & showcase for **[ghostrager1990.github.io](https://ghostrager1990.
 - **[ClipZap](https://www.clipzap.site/)** — Private in-browser video trimmer, GIF maker, crop/letterbox tool, snapshot grabber & WAV audio extractor.
 - **[Sarkar Resizer](https://sarkar-resizer.vercel.app/)** — Indian govt exam photo & signature optimizer (SSC, UPSC, IBPS, NTA NEET/JEE, Passport) with DOP stamp & 20–50 KB compression.
 
+## Digital Store
+- **[Stanorius Software on Kreato](https://kreato.co.in/stanoriussoft)** — Templates, utilities, LUT packs & productivity sheets for builders and creators.
+
 ---
 © 2027 Stanorius Software · [@ghostrager1990](https://github.com/ghostrager1990)
