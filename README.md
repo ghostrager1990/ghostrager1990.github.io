@@ -8,6 +8,9 @@ Landing page & showcase for **[ghostrager1990.github.io](https://ghostrager1990.
 - **[PhotonTray](https://github.com/ghostrager1990/PhotonTray)** (`v1.3.0`) — Windows 11 DDC/CI brightness & contrast tray flyout with automatic HDR SDR-brightness control.
 - **[RAM Cleaner & Standby Purger](https://github.com/ghostrager1990/RAM-Cleaner-Standby-Purger)** (`v1.1.0`) — Native NT kernel standby list & working set purger with game-pause exclusions.
 
+## Open-Source Browser Extension
+- **[StoryCompass](https://github.com/ghostrager1990/storycompass)** (`v1.0.3`) — Zero-backend FanFiction.net advanced search & filter extension for Chrome, Edge, Brave & Firefox.
+
 ## Live Web Apps (100% Client-Side, Zero Uploads)
 - **[ClipZap](https://www.clipzap.site/)** — Private in-browser video trimmer, GIF maker, crop/letterbox tool, snapshot grabber & WAV audio extractor.
 - **[Sarkar Resizer](https://sarkar-resizer.vercel.app/)** — Indian govt exam photo & signature optimizer (SSC, UPSC, IBPS, NTA NEET/JEE, Passport) with DOP stamp & 20–50 KB compression.
