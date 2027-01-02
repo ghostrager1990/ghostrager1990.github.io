@@ -9,7 +9,7 @@ Landing page & showcase for **[ghostrager1990.github.io](https://ghostrager1990.
 - **[RAM Cleaner & Standby Purger](https://github.com/ghostrager1990/RAM-Cleaner-Standby-Purger)** (`v1.1.0`) — Native NT kernel standby list & working set purger with game-pause exclusions.
 
 ## Open-Source Browser Extension
-- **[StoryCompass](https://github.com/ghostrager1990/storycompass)** (`v1.0.3`) — Zero-backend FanFiction.net advanced search & filter extension for Chrome, Edge, Brave & Firefox.
+- **[StoryCompass](https://github.com/ghostrager1990/storycompass)** (`v1.0.3` · **[Install on Edge](https://microsoftedge.microsoft.com/addons/detail/kjhdaopngglodkmecmklleidkcipdedn)**) — Zero-backend FanFiction.net advanced search & filter extension for Chrome, Edge, Brave & Firefox.
 
 ## Live Web Apps (100% Client-Side, Zero Uploads)
 - **[ClipZap](https://www.clipzap.site/)** — Private in-browser video trimmer, GIF maker, crop/letterbox tool, snapshot grabber & WAV audio extractor.
